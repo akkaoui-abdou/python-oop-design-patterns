@@ -1,4 +1,6 @@
-## écrire un code en python avec les principes de la POO, design pattern:
+## POO Design Pattern
+
+écrire un code en python avec les principes de la POO, design pattern:
 permettant de pendre en considération le type d'opération que ça soit (calculer les nombres premier, les nombres paires,..)
 
 
